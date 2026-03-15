@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Trading License - eCitie</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; font-size: 11px; color: #333; }
+        
+        /* Top Bar */
+        .top-bar { background: #000; color: #fff; text-align: right; padding: 4px 20px; font-size: 10px; }
+        .top-bar span::before { content: "📞"; margin-right: 5px; }
+
+        /* HEADER FIX: The City Skyline Background */
+        .header {
+            /* We use a linear gradient overlay on top of the background image */
+            background: 
+                linear-gradient(to right, rgba(253, 252, 241, 0.7) 0%, rgba(233, 229, 197, 0.7) 100%),
+                url('bg.jpg'); /* Replace with your skyline image */
+            background-size: cover;
+            background-position: center;
+            height: 90px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+            border-bottom: 2px solid #000;
+        }
+        .header img { height: 60px; width: auto; }
+
+        .container { display: flex; width: 100%; min-height: 700px; }
+
+        /* Left Sidebar: Correct Yellow and Icons */
+        .sidebar-left { width: 170px; background: #fdf8c2; padding: 10px; border-right: 1px solid #e2d9a5; flex-shrink: 0; }
+        .nav-item { display: flex; align-items: center; margin-bottom: 2px; text-decoration: none; color: #388E3C; padding: 6px 5px; border-bottom: 1px solid #e2d9a5; }
+        .nav-item::before { content: "📁"; color: #d32f2f; margin-right: 8px; font-size: 10px; }
+
+        /* Main Content Details */
+        .content { flex-grow: 1; padding: 20px 30px; background: #fff; }
+        .content h2 { color: #388E3C; font-size: 18px; border-bottom: 1px solid #388E3C; padding-bottom: 8px; margin-bottom: 20px; font-weight: normal; }
+
+        .data-row { display: flex; margin-bottom: 0; border-bottom: 1px solid #f0f0f0; padding: 6px 0; }
+        .label { width: 220px; font-weight: bold; text-align: right; padding-right: 20px; color: #444; }
+        .value { color: #000; text-transform: uppercase; }
+
+        /* Sidebar Right: Revenue Sources */
+        .sidebar-right { width: 180px; background: #fdf8c2; padding: 15px; border-left: 1px solid #e2d9a5; flex-shrink: 0; }
+        .rev-title { color: #388E3C; font-size: 20px; margin-bottom: 15px; font-weight: normal; }
+        .rev-item { display: flex; align-items: center; margin-bottom: 10px; color: #388E3C; font-size: 11px; }
+        .rev-item span { width: 10px; height: 10px; border-radius: 50%; display: inline-block; margin-right: 8px; border: 1px solid #999; }
+
+        /* Calendar */
+        .calendar-box { margin-top: 25px; border: 1px solid #e2d9a5; background: #fff; padding: 2px; }
+        .cal-header { background: #fcf4a3; color: #d32f2f; padding: 4px; font-weight: bold; text-align: center; }
+        .cal-table { width: 100%; border-collapse: collapse; text-align: center; font-size: 10px; }
+        .cal-table th { color: #d32f2f; padding: 2px; }
+        .weekend { color: #d32f2f; }
+        .today-green { background: #388E3C; color: #fff !important; font-weight: bold; }
+
+        /* Back Button Bar */
+        .footer-btn-bar { background: #e0ddd0; padding: 12px; margin-top: 25px; border: 1px solid #ccc; }
+        .btn-back { background: #444; color: #fff; border: 1px solid #000; padding: 2px 15px; cursor: pointer; font-size: 11px; }
+
+        /* Red Footer */
+        .footer { background: #d32f2f; color: #fff; padding: 15px 30px; margin-top: 20px; }
+        .footer-copyright { border-bottom: 1px solid rgba(255,255,255,0.3); padding-bottom: 8px; margin-bottom: 8px; }
+        .footer-links { display: flex; flex-wrap: wrap; gap: 15px; font-size: 10px; }
+        .footer-links span { cursor: pointer; text-decoration: underline; }
+    </style>
+</head>
+<body>
+
+    <div class="top-bar"><span>Call Centre Tel: +256 (0)31 900000/0800 299000</span></div>
+    
+    <header class="header">
+        <img src="logo1.png" alt="KCCA">
+        <img src="ecity.png" alt="eCitie">
+    </header>
+
+    <div class="container">
+        <aside class="sidebar-left">
+            <a href="#" class="nav-item">Login</a>
+            <a href="#" class="nav-item">Apply: COIN for individual</a>
+            <a href="#" class="nav-item">Apply: COIN for non-individual</a>
+            <a href="#" class="nav-item">Track Application</a>
+            <a href="#" class="nav-item">Register Payment</a>
+            <a href="#" class="nav-item">ONTR Payments</a>
+            
+            <div class="calendar-box">
+                <div class="cal-header">March 2026</div>
+                <table class="cal-table">
+                    <tr><th class="weekend">S</th><th>M</th><th>T</th><th>W</th><th>T</th><th>F</th><th class="weekend">S</th></tr>
+                    <tr><td class="weekend">1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td class="weekend">7</td></tr>
+                    <tr><td class="weekend">8</td><td>9</td><td>10</td><td>11</td><td>12</td><td>13</td><td class="weekend today-green">14</td></tr>
+                </table>
+            </div>
+        </aside>
+
+        <main class="content">
+            <h2>TRADING LICENSE APPLICATION CERTIFICATE</h2>
+            <div class="data-row"><div class="label">Customer:</div><div class="value">MAKOME CONSTRUCTION
+CONSTRUCTION COMPANY
+LTD</div></div>
+            <div class="data-row"><div class="label">Business Name:</div><div class="value">MAKOME CONSTRUCTION
+CONSTRUCTION COMPANY
+LTD</div></div>
+            <div class="data-row"><div class="label">Trading License year:</div><div class="value">2025</div></div>
+            <div class="data-row"><div class="label">Nature of business:</div><div class="value">Construction Industry</div></div>
+            <div class="data-row"><div class="label">Division:</div><div class="value">Nakawa Division</div></div>
+            <div class="data-row"><div class="label">Parish:</div><div class="value">Luzira</div></div>
+            <div class="data-row"><div class="label">Grade:</div><div class="value">3</div></div>
+            <div class="data-row"><div class="label">Amount:</div><div class="value">385000.00</div></div>
+            <div class="data-row"><div class="label">Local Service Tax:</div><div class="value">UGX 50000.00</div></div>
+            <div class="data-row"><div class="label">Trading license number:</div><div class="value">20251639012</div></div>
+            <div class="data-row"><div class="label">License Expiry Date:</div><div class="value">2026-01-24 00:00:00</div></div>
+
+            <div class="footer-btn-bar">
+                <button class="btn-back">Back</button>
+            </div>
+        </main>
+
+        <aside class="sidebar-right">
+            <div class="rev-title">Revenue<br>Sources</div>
+            <div class="rev-item"><span style="background: #90ee90;"></span> Local Hotel</div>
+            <div class="rev-item"><span style="background: #add8e6;"></span> Business Licenses</div>
+            <div class="rev-item"><span style="background: #ff6347;"></span> Local Service Tax</div>
+            <div class="rev-item"><span style="background: #90ee90;"></span> Markets</div>
+            <div class="rev-item"><span style="background: #ffd700;"></span> Rent and Rates</div>
+            <div class="rev-item"><span style="background: #00bcd4;"></span> Property Rates</div>
+        </aside>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-copyright">
+            Copyright © 2026, eCitie. All rights reserved.
+        </div>
+        <div class="footer-links">
+            <span>Report a query</span> | <span>Feedback</span> | <span>Holidays</span> | <span>Exchange Rates</span> | <span>Useful Links</span> | <span>Key Contacts</span>
+        </div>
+    </footer>
+
+</body>
+</html>
